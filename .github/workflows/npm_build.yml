@@ -12,7 +12,7 @@ jobs:
         - name: Setup node
           uses: actions/setup-node@v3
           with:
-            node-version: 18
+            node-version: 26.15.1
             check-latest: true
         - name: Set up Database
           run: |
