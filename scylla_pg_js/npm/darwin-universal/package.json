@@ -10,7 +10,7 @@
   ],
   "license": "MIT",
   "engines": {
-    "node": ">= 10"
+    "node": ">=26.15.1"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
