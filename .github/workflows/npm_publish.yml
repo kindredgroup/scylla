@@ -70,9 +70,9 @@ jobs:
     name: stable - ${{ matrix.settings.target }} - node@26.15.1
     runs-on: ${{ matrix.settings.host }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Setup node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         if: ${{ !matrix.settings.docker }}
         with:
           node-version: 26.15.1
@@ -81,7 +81,6 @@ jobs:
         uses: dtolnay/rust-toolchain@1.89.0
         if: ${{ !matrix.settings.docker }}
         with:
-          toolchain: 1.89.0
           target: ${{ matrix.settings.target }}
       - name: Cache cargo
         uses: actions/cache@v4
@@ -162,7 +161,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Setup node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: 26.15.1
           check-latest: true
