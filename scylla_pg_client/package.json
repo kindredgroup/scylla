@@ -1,10 +1,10 @@
 {
   "name": "@kindredgroup/scylla_pg_client",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Scylla task scheduler, javascript binding.for postgres",
   "engines": {
-    "node": ">=14.16.1",
-    "npm": ">=6.14.12"
+    "node": ">=26.15.1",
+    "npm": ">=11.21.3"
   },
   "repository": {
     "type": "git",
@@ -17,7 +17,7 @@
   "email": "asharmaanil@gmail.com",
   "license": "MIT",
   "dependencies": {
-    "@kindredgroup/scylla_pg_js": "0.2.5"
+    "@kindredgroup/scylla_pg_js": "0.2.6"
   },
   "devDependencies": {
     "@ava/typescript": "^4.1.0",
